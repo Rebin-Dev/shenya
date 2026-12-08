@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ff8fbd">
+  <title>دنیای شنیا 💗</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hearts" aria-hidden="true">💗　♡　🌸　♡　💗</div>
+  <main class="shell">
+    <section class="screen active" id="gate">
+      <div class="sparkle">✧･ﾟ: *✧･ﾟ:* </div>
+      <div class="emoji">🎀</div>
+      <h1>فقط خوشگل‌ترین دختر دنیا می‌تونه وارد بشه!</h1>
+      <p>اسم خودت رو به انگلیسی بنویس تا مطمئن بشیم خودِ خودتی 💕</p>
+      <form id="gateForm" class="stack">
+        <input id="nameInput" type="text" placeholder="اسم به انگلیسی..." autocomplete="off" required>
+        <button class="primary" type="submit">ورود به دنیای صورتی ✨</button>
+      </form>
+      <p class="error" id="gateError" aria-live="polite"></p>
+    </section>
+
+    <section class="screen" id="checking">
+      <div class="emoji pulse">💞</div>
+      <h2>درحال تایید...</h2>
+      <p>یه لحظه صبر کن خوشگله 🌷</p>
+    </section>
+
+    <section class="screen" id="welcome">
+      <div class="emoji">🩷</div>
+      <h1>معلومه خیلی خوشگلی که تونستی وارد سایت بشی!</h1>
+      <p>خوش اومدی شنیا اگه الان داری با این سایت کار می‌کنی پس معلومه حسابی خوشگلی 🥹</p>
+      <p class="scroll-note">یه کم بیا پایین تا با هم شروع کنیم ↓</p>
+      <button class="primary" data-next="intro">بزن بریم 💗</button>
+    </section>
+
+    <section class="screen" id="intro">
+      <div class="emoji">🥰</div>
+      <h2>شنیا خانوم، آماده‌ای؟</h2>
+      <p>قراره چندتا سؤال کوچولو ازت بپرسم. آماده‌ای که شروع کنیم؟</p>
+      <div class="choice-row">
+        <button class="primary" data-next="stage1">ارههه 😍</button>
+        <button class="soft" id="noBtn">نههه 🙈</button>
+      </div>
+      <p id="noMessage" class="hint" aria-live="polite"></p>
+    </section>
+
+    <section class="screen" id="stage1">
+      <div class="progress"><span style="width:33%"></span></div>
+      <p class="step">مرحله اول از سه 🌸</p>
+      <h2>چندتا سؤال خوشمزه و قشنگ</h2>
+      <label for="q1">۱. غذای مورد علاقه‌ات چیه؟ 🍓</label>
+      <textarea id="q1" rows="2" placeholder="اینجا بنویس..."></textarea>
+      <label for="q2">۲. چه چیزی بیشتر از همه خوشحالت می‌کنه؟ 🦋</label>
+      <textarea id="q2" rows="2" placeholder="اینجا بنویس..."></textarea>
+      <button class="primary" id="toStage2">ثبت جواب‌ها و ادامه 💗</button>
+    </section>
+
+    <section class="screen" id="stage2">
+      <div class="progress"><span style="width:66%"></span></div>
+      <p class="step">مرحله دوم از سه 🌷</p>
+      <h2>بریم سراغ سؤال‌های بعدی</h2>
+      <label for="q3">۳. به نظرت طراح چه حسی بهت داره؟ 💌</label>
+      <textarea id="q3" rows="2" placeholder="نظرت رو بنویس..."></textarea>
+      <label for="q4">۴. تو چه حسی به طراح داری؟ 🥺</label>
+      <textarea id="q4" rows="2" placeholder="هرچی دوست داری بنویس..."></textarea>
+      <button class="primary" id="toStage3">ادامه بده 🌸</button>
+    </section>
+
+    <section class="screen" id="stage3">
+      <div class="progress"><span style="width:100%"></span></div>
+      <p class="step">مرحله آخر از سه 🎀</p>
+      <h2>دو سؤال آخر مونده!</h2>
+      <label for="q5">۵. بهترین کاری که کسی تا حالا برات انجام داده چی بوده؟ 🌟</label>
+      <textarea id="q5" rows="2" placeholder="تعریف کن..."></textarea>
+      <label for="q6">۶. به پسری که می‌گه دوستت داره اعتماد داری؟ 💗</label>
+      <textarea id="q6" rows="2" placeholder="جوابت رو بنویس..."></textarea>
+      <button class="primary" id="toFinal">رفتن به سؤال آخر 🎁</button>
+    </section>
+
+    <section class="screen" id="final">
+      <div class="emoji">💝</div>
+      <h2>یه پیام برای طراح بنویس</h2>
+      <p>شنیا، هر حرفی دوست داری به طراح بگی اینجا بنویس. بعدش می‌تونی همه جواب‌هات رو به تلگرام بفرستی.</p>
+      <textarea id="finalMessage" rows="5" placeholder="پیامت برای طراح..."></textarea>
+      <label class="consent"><input type="checkbox" id="consent"> موافقم جواب‌هایی که نوشتم در متن تلگرام قرار بگیرن.</label>
+      <button class="primary" id="sendTelegram">آماده‌کردن پیام در تلگرام 💌</button>
+      <p class="hint" id="sendHint" aria-live="polite">با زدن دکمه، تلگرام باز می‌شه و متن آماده میاد؛ ارسال نهایی با خودته.</p>
+    </section>
+
+    <section class="screen" id="done">
+      <div class="emoji">🌷</div>
+      <h2>ممنون که وقت گذاشتی شنیا!</h2>
+      <p>پیامت آماده شد. اگه تلگرام باز نشده، می‌تونی متن رو کپی کنی و برای <bdi>@PRO_MAX1253</bdi> بفرستی.</p>
+      <button class="primary" id="copyMessage">کپی‌کردن همه جواب‌ها 📋</button>
+      <p class="hint" id="copyHint" aria-live="polite"></p>
+    </section>
+
+    <footer>ساخته شده با 💗 توسط <bdi>rebindev</bdi> · <bdi>rebindev.ir</bdi></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
